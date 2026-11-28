@@ -88,6 +88,12 @@ test_cases:
     18DAF1EF03410411
     18DAF11E03410411
 - expected_values:
+    LOAD_PCT: 10.58824
+  response: |-
+    18DAF1100341041B
+    18DAF11E03410419
+    18DAF1EF0341041B
+- expected_values:
     LOAD_PCT: 12.54902
   response: |-
     18DAF1100341041F
@@ -111,6 +117,13 @@ test_cases:
     18DAF11E03410410
     18DAF1EF03410410
     18DAF11003410413
+- expected_values:
+    LOAD_PCT: 25.4902
+  response: |-
+    18DAF11E2EB4115555555555
+    18DAF1EF0341043A
+    18DAF11E0341043A
+    18DAF11003410441
 - expected_values:
     LOAD_PCT: 0
   response: |-
