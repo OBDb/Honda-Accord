@@ -63,6 +63,16 @@ test_cases:
     18DAF101024700
     18DAF102024700
 - expected_values:
+    EQ_RAT: 1
+  response: |-
+    18DAF1100441448000
+    18DAF1EF024A00
+    18DAF107024A00
+    18DAF110024A00
+    18DAF106024A00
+    18DAF101024A00
+    18DAF102024A00
+- expected_values:
     EQ_RAT: 1.00873
   response: |-
     18DAF110044144811E
