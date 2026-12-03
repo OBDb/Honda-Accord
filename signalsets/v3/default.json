@@ -792,7 +792,7 @@
   "signals": [
     {"id": "ACCORD_RAW_1E_E50D", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 1E 22 E50D", "description": "Captured to learn this reply's layout. Its listed contents: 1ST_CORERROR."}
   ]},
-{ "hdr": "DA1E", "rax": "1E", "dbg": true, "cmd": {"22": "E82A"}, "freq": 60,
+{ "hdr": "DA1E", "rax": "1E", "cmd": {"22": "E82A"}, "freq": 60, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "ACCORD_RAW_1E_E82A", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 1E 22 E82A", "description": "Captured to learn this reply's layout. Its listed contents: TCU Setup."}
   ]},
