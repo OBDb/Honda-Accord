@@ -670,7 +670,7 @@
     {"id": "ACCORD_MISFIRE_COUNT_3_VAR_2", "path": "Engine", "fmt": {"bix": 304, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire count #3, variant 2"},
     {"id": "ACCORD_MISFIRE_COUNT_4_VAR_2", "path": "Engine", "fmt": {"bix": 320, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire count #4, variant 2"}
   ]},
-{ "hdr": "DA11", "rax": "11", "dbg": true, "cmd": {"22": "2666"}, "freq": 5,
+{ "hdr": "DA11", "rax": "11", "cmd": {"22": "2666"}, "freq": 5, "dbgfilter": { "to": 2010, "from": 2012 },
   "signals": [
     {"id": "ACCORD_OIL_LEVEL", "path": "Engine", "fmt": {"bix": 48,  "len": 8, "max": 127.5,             "div": 2,             "unit": "millimeters" }, "name": "Engine oil level"},
     {"id": "ACCORD_EOT_VAR_1", "path": "Engine", "fmt": {"bix": 88,  "len": 8, "max": 215,   "min": -40,           "add": -40, "unit": "celsius"     }, "name": "Engine oil temperature, variant 1"},
