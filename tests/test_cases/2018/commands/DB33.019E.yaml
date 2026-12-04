@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     EXH_RATE: 13.2
   response: 18DAF11004419E0042
+- expected_values:
+    EXH_RATE: 16.8
+  response: 18DAF11004419E0054
+- expected_values:
+    EXH_RATE: 19.4
+  response: 18DAF11004419E0061
+- expected_values:
+    EXH_RATE: 25.4
+  response: 18DAF11004419E007F
