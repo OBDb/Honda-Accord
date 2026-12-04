@@ -1,9 +1,17 @@
 command_id: DB33.019D
 test_cases:
 - expected_values:
+    FUEL_RATE_ALT: 0
+    VFUEL_RATE: 0
+  response: 18DAF11006419D00000000
+- expected_values:
     FUEL_RATE_ALT: 0.2
     VFUEL_RATE: 0.2
   response: 18DAF11006419D000A000A
+- expected_values:
+    FUEL_RATE_ALT: 0.22
+    VFUEL_RATE: 0.22
+  response: 18DAF11006419D000B000B
 - expected_values:
     FUEL_RATE_ALT: 0.24
     VFUEL_RATE: 0.24

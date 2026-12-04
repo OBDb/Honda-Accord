@@ -1,6 +1,11 @@
 command_id: DB33.0149
 test_cases:
 - expected_values:
+    APP_D: 20
+  response: |-
+    18DAF11003414932
+    18DAF11E03414933
+- expected_values:
     APP_D: 20.39216
   response: |-
     18DAF11003414934
