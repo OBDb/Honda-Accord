@@ -685,7 +685,7 @@
   ]},
 { "hdr": "DA1D", "rax": "1D", "cmd": {"22": "2201"}, "freq": 5, "dbgfilter": { "to": 2007, "years": [2009], "from": 2013 },
   "signals": [
-    {"id": "ACCORD_ATF_T", "path": "Transmission", "fmt": {"bix": 208, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Automatic transmission fluid temperature"}
+    {"id": "ACCORD_ATF_T", "path": "Transmission", "fmt": {"bix": 208, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Automatic transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "DA1D", "rax": "1D", "dbg": true, "cmd": {"22": "2203"}, "freq": 1,
   "signals": [
@@ -760,7 +760,7 @@
   ]},
 { "hdr": "DA1E", "rax": "1E", "dbg": true, "cmd": {"22": "3083"}, "freq": 5,
   "signals": [
-    {"id": "ACCORD_ATF_T_DA1E", "path": "Transmission", "fmt": {"bix": 112, "len": 8, "max": 200, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature"}
+    {"id": "ACCORD_ATF_T_DA1E", "path": "Transmission", "fmt": {"bix": 112, "len": 8, "max": 200, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "DA1E", "rax": "1E", "dbg": true, "cmd": {"22": "3086"}, "freq": 0.25,
   "signals": [
