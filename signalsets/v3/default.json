@@ -935,7 +935,7 @@
   "signals": [
     {"id": "ACCORD_RAW_53_8005", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 53 22 8005", "description": "Captured to learn this reply's layout. Its listed contents: Front Passenger's Weight."}
   ]},
-{ "hdr": "DA53", "rax": "53", "cmd": {"22": "8010"}, "freq": 60, "dbgfilter": { "to": 2012, "years": [2014, 2015, 2016, 2017], "from": 2019 },
+{ "hdr": "DA53", "rax": "53", "cmd": {"22": "8010"}, "freq": 60, "filter": { "to": 2022, "from": 2026 }, "dbgfilter": { "to": 2012, "years": [2014, 2015, 2016, 2017], "from": 2019 },
   "signals": [
     {"id": "ACCORD_RAW_53_8010", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 53 22 8010", "description": "Captured to learn this reply's layout. Its listed contents: Left Front Airbag, Left Front/Rear Seat Belt Tensioner and/or Left Knee Airbag Deployed; Left Knee Airbag Deployed; Right Front Airbag, Right Front/Rear Seat Belt Tensioner and/or Right Knee Airbag Deployed; Right Knee Airbag Deployed; Both or Only Side Curtain Airbag and Seat Belt Tensioner Deployed; ...."}
   ]},
@@ -975,7 +975,7 @@
   "signals": [
     {"id": "ACCORD_RAW_60_702B", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 60 22 702B", "description": "Captured to learn this reply's layout. Its listed contents: Instantaneous Fuel Consumption Control Mode; Instantaneous Fuel Consumption Display unit; Instantaneous Fuel Consumption Value."}
   ]},
-{ "hdr": "DA60", "rax": "60", "cmd": {"22": "7060"}, "freq": 30, "dbgfilter": { "to": 2012, "years": [2014, 2015, 2016], "from": 2018 },
+{ "hdr": "DA60", "rax": "60", "cmd": {"22": "7060"}, "freq": 30, "filter": { "to": 2022, "from": 2026 }, "dbgfilter": { "to": 2012, "years": [2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "ACCORD_MAINT_OIL_FLT",   "path": "Engine", "fmt": {"bix": 112, "len": 16, "max": 9999, "unit": "unknown" }, "name": "Maintenance, oil & filter"},
     {"id": "ACCORD_MAINT_SPARK",     "path": "Engine", "fmt": {"bix": 128, "len": 16, "max": 9999, "unit": "unknown" }, "name": "Maintenance, spark plugs & valves"},
