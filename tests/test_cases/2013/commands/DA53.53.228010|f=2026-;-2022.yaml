@@ -1,4 +1,4 @@
-command_id: DA53.53.228010
+command_id: DA53.53.228010|f=2026-;-2022
 test_cases:
 - expected_values:
     ACCORD_RAW_53_8010: 0
