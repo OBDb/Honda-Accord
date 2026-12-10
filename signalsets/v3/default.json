@@ -131,11 +131,11 @@
   "signals": [
     {"id": "ACCORD_RAW_10_2580", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2580", "description": "Captured to learn this reply's layout. Its listed contents: DPF Regeneration; DPF related parameter state."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2600"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2600"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_2600", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2600", "description": "Captured to learn this reply's layout. Its listed contents: ECU identity / diagnostic identification."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2601"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2601"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_2601", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2601", "description": "Captured to learn this reply's layout. Its listed contents: Fixed three-byte identity."}
   ]},
@@ -143,12 +143,12 @@
   "signals": [
     {"id": "ACCORD_RAW_10_260F", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 260F", "description": "Captured to learn this reply's layout. Its listed contents: DEVEDATA."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2610"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2610"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_GENERATOR", "path": "Engine", "fmt": {"bix": 184, "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Generator"},
     {"id": "ACCORD_AC_CLUTCH", "path": "Engine", "fmt": {"bix": 262, "len": 1, "max": 1,                           "unit": "offon"   }, "name": "A/C clutch"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2611"}, "freq": 5, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2611"}, "freq": 5, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_FUEL_AIR_RATIO", "path": "Fuel",   "fmt": {           "len": 8,  "max": 255,                             "unit": "scalar" }, "name": "Fuel/air commanded equivalence ratio"},
     {"id": "ACCORD_AIRGAS_RATIO",   "path": "Engine", "fmt": {"bix": 64, "len": 16, "max": 29.4, "mul": 29.4, "div": 65535, "unit": "scalar" }, "name": "Air/gas ratio"}
@@ -174,15 +174,15 @@
   "signals": [
     {"id": "ACCORD_RAW_10_261A", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 261A", "description": "Captured to learn this reply's layout. Its listed contents: Primary O2 Sensor / Primary HO2S (Sensor1); Oil Temperature sensor; Oil Temperature; Intake air temperature sensor(voltage); Intake air temperature sensor(temperature); Variable capacity engine oil pump output."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2620"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2620"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_2620", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2620", "description": "Captured to learn this reply's layout. Its listed contents: TP Sensor; MAF Sensor; Baro Sensor; ECT Sensor 1; Rocker Arm Oil Pressure Sensor; IAT Sensor (1); Spark Advance; Spark Advance Exhaust Side; EGR L Command; EGR Valve Position Sensor (EGR Vls); MAP Sensor; Engine Speed; REL TP Sensor; F Injector; Battery; Vehicle Speed; Vehicle Speed(PCM)."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2621"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2621"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_2621", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2621", "description": "Captured to learn this reply's layout. Its listed contents: Fuel Alcohol Content Learned Condition; AF Lambda Cmd; AF B1 Lambda Cmd; AF FB Cmd B1; AF B2 Lambda Cmd; AF FB Cmd B2; AF FB Cmd; Engine Cold Start Condition; Subfuel Solenoid Operation; FSS B1; FSS B2; MAF Sensor (Hi Res); Fuel Alcohol Content Learned Value; AF FB (ST Fuel Trim); ST Fuel Trim B1; ST Fuel Trim B2; AF FB AVE (LT Fuel Trim); AF FB AVE(LT Fuel Trim) B1; AF FB AVE(LT Fuel Trim) B2; ...."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2622"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2622"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_2622", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2622", "description": "Captured to learn this reply's layout. Its listed contents: APP Sensor; APP Sensor A; APP Sensor B; VPS SOL; (Rocker Arm) Oil Pressure Sensor (B); Throttle VLV; TP Sensor A; TP Sensor B; Idle Target TH; Target TH VLV; F Injector Active Side; Rocker Arm Oil Pressure Switch B (Bank 1); Rocker Arm Oil Pressure Switch; Rocker Arm Oil Control Sol.  1; Solenoid 1 Return Signal; ROCKER ARM OIL CONTROL SOL.  2; SOLENOID 2 RETURN SIGNAL."}
   ]},
@@ -215,27 +215,27 @@
     {"id": "ACCORD_ODO",   "path": "Trips",  "fmt": {"bix": 344, "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer",                "suggestedMetric": "odometer"},
     {"id": "ACCORD_RUNTM", "path": "Clocks", "fmt": {"bix": 368, "len": 16, "max": 65535,    "unit": "seconds"    }, "name": "Time since engine start", "description": "How long it's been since the engine started."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2661"}, "freq": 0.25, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2661"}, "freq": 0.25, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_FUELAIR_CAR", "path": "Engine", "fmt": {"bix": 64, "len": 16, "max": 29.4, "div": 2229.08163265, "unit": "scalar" }, "name": "Fuel/air commanded equivalence ratio"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2662"}, "freq": 0.25, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2662"}, "freq": 0.25, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_KNOCK_CONTROL", "path": "Engine", "fmt": {"bix": 80,  "len": 8, "max": 2,   "mul": 2,   "div": 255, "unit": "unknown" }, "name": "Knock control",                "description": "ECU's determination of fuel quality."},
     {"id": "ACCORD_VTC_DUTY",      "path": "Engine", "fmt": {"bix": 224, "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Variable timing control duty", "description": "How long the valve is energized versus how long it's not energized, expressed as a percentage. The higher the duty percentage, the more the cam timing is advanced toward its maximum potential."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2663"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2663"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_MIS_1", "path": "Engine", "fmt": {"bix": 272, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire count #1"},
     {"id": "ACCORD_MIS_2", "path": "Engine", "fmt": {"bix": 288, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire count #2"},
     {"id": "ACCORD_MIS_3", "path": "Engine", "fmt": {"bix": 304, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire count #3"},
     {"id": "ACCORD_MIS_4", "path": "Engine", "fmt": {"bix": 320, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire count #4"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2664"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022, 2023], "from": 2025 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2664"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "ACCORD_RAW_10_2664", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2664", "description": "Captured to learn this reply's layout. Its listed contents: Battery Fan Command; Battery Fan Return Signal; Brake Switch B; Brake Switch; Cruise Brake Sw/Idle Stop Sw; C.C Cancel History.1; C.C Cancel History.2; C.C Cancel History.3; C.C Cancel History.4; C.C Cancel History.5; C.C Cancel History.6; C.C Cancel History.7; C.C Cancel History.8; C.C Cancel History.9; C.C Cancel History.10; Cruise Control System Switch Status; Shift/Clutch Sw; Idle Stop Sw; ...."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2665"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2665"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_2665", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2665", "description": "Captured to learn this reply's layout. Its listed contents: CATRT-B1; CATRT-B2; Drive Time; Over Eng Tm; Mildist; EGR Flow Open Ratio; Soak Time; Knock Sensor (Circuit Diag)-B1; Knock Sensor (Circuit Diag)-B2; Max Eng Spd; Air Temp."}
   ]},
@@ -264,7 +264,7 @@
   "signals": [
     {"id": "ACCORD_RAW_10_266E", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 266E", "description": "Captured to learn this reply's layout. Its listed contents: AF Heater; AF Sensor B1 Pump Cell; AF Sensor B2 Pump Cell; AF Sensor B1 Mode; AF Sensor B2 Mode; AF Sensor B1 Impedance; AF Sensor B2 Impedance; AF Sensor B1 Voltage Supply; AF Sensor B2 Voltage Supply; AF Sensor Voltage Supply; AF Sensor B1 VS Sell Signal; AF Sensor B2 VS Sell Signal."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "266F"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "266F"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_266F", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 266F", "description": "Captured to learn this reply's layout. Its listed contents: CKP A Noise; CMP Noise; CKP B Noise; CMP A No Pulse; CKP No Pulse; CMP B No Pulse; CMP 2 No Pulse; CKP Noise; CMP B Noise; CMP A Noise; CMP 2 Noise."}
   ]},
@@ -280,7 +280,7 @@
   "signals": [
     {"id": "ACCORD_RAW_10_2672", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2672", "description": "Captured to learn this reply's layout. Its listed contents: Cata Monitor Condition B2."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2673"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2673"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_2673", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2673", "description": "Captured to learn this reply's layout. Its listed contents: Cata Monitor Condition; Cata Monitor Condition B1; Cata Monitor Condition B2."}
   ]},
@@ -288,7 +288,7 @@
   "signals": [
     {"id": "ACCORD_RAW_10_2674", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2674", "description": "Captured to learn this reply's layout. Its listed contents: RLTOK / RLTNG symbol families (HDS source symbols."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2676"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022, 2023], "from": 2025 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2676"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "ACCORD_RAW_10_2676", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2676", "description": "Captured to learn this reply's layout. Its listed contents: maybe PSP Switch; Brake Switch; NP Switch; Cruise Brake Sw/Idle Stop Sw; Clutch Pedal Position Switch B Status; Clutch Pedal Position Switch A."}
   ]},
@@ -296,23 +296,23 @@
   "signals": [
     {"id": "ACCORD_RAW_10_2677", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2677", "description": "Captured to learn this reply's layout. Its listed contents: Unknown."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2678"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2678"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_2678", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2678", "description": "Captured to learn this reply's layout. Its listed contents: Captured raw fuel-level data / average-rise flag / Fuel Level(Average)."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2679"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2679"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_2679", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2679", "description": "Captured to learn this reply's layout. Its listed contents: Captured battery-voltage data / Battery Voltage."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "267A"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "267A"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_267A", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 267A", "description": "Captured to learn this reply's layout. Its listed contents: Captured coolant-temperature data / Engine Coolant Temperature."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "267B"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "267B"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_267B", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 267B", "description": "Captured to learn this reply's layout. Its listed contents: Fuel Tank Pressure Sensor Rationality Monitor; Equivalent Duration the Pcs Duty Control; PURGE CORRECTION FACTOR (FOR BANK2)."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "267C"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022, 2023], "from": 2025 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "267C"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "ACCORD_RAW_10_267C", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 267C", "description": "Captured to learn this reply's layout. Its listed contents: EVAP cycle, signed delta and qualification-ratio snapshots; HDS layout alternatives retained)."}
   ]},
@@ -320,7 +320,7 @@
   "signals": [
     {"id": "ACCORD_RAW_10_267D", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 267D", "description": "Captured to learn this reply's layout. Its listed contents: Unknown."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "267E"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "267E"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_267E", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 267E", "description": "Captured to learn this reply's layout. Its listed contents: i-VTEC Indicator Command; APP Sensor; Genertion Direction Value to ACG."}
   ]},
@@ -332,7 +332,7 @@
   "signals": [
     {"id": "ACCORD_RAW_10_2680", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2680", "description": "Captured to learn this reply's layout. Its listed contents: Generation Stop On ACG; Turn Stop On ACG; Hight Temperature Abnormal On ACG; ACG Excitation Current; Genertion Direction Value to ACG."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2681"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022, 2023], "from": 2025 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2681"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "ACCORD_RAW_10_2681", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2681", "description": "Captured to learn this reply's layout. Its listed contents: Reset on Battery Sensor; Survey Infomation Battery Management(3); Nonvolatile Memory Info (Battery Sensor); Current Detection Status; Battery Current (Battery Sensor); Estimated Battery Resistance (Battery Sensor); Survey Infomation Battery Management(2); Survey Infomation Battery Management(1); Temperature Detection Status; Estimated Battery Temperature; Voltage Detection Status; ...."}
   ]},
@@ -340,19 +340,19 @@
   "signals": [
     {"id": "ACCORD_RAW_10_2682", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2682", "description": "Captured to learn this reply's layout. Its listed contents: Survey Infomation Battery Management(5); Survey Infomation Battery Management(4)."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2683"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022, 2023], "from": 2025 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2683"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "ACCORD_RAW_10_2683", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2683", "description": "Captured to learn this reply's layout. Its listed contents: Distance Traveled (City); Distance Traveled (Highway); Integrated Value of Engine Run Time (City); Integrated Value of Engine Run Time(Highway); Integrated Value of Time (Stopping: Idling Condition Status or Idling Stop Status); Fuel Consumption (City); Fuel Consumption (Highway); Fuel Consumption (Stopping: Idling Condition Status or Idling Stop Status)."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2684"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022, 2023], "from": 2025 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2684"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "ACCORD_RAW_10_2684", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2684", "description": "Captured to learn this reply's layout. Its listed contents: Distance Traveled Under ECON Control (City); Distance Traveled Under ECON Control (Highway); Integrated Value of Engine Run Time Under ECON Control (City); Integrated Value of Engine Run Time Under ECON Control (Highway); Fuel Consumption Under ECON Control (City); Fuel Consumption Under ECON Control (Highway)."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2685"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2685"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_2685", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2685", "description": "Captured to learn this reply's layout. Its listed contents: Misfire Driving Cycle; Cyl Crank Speed #1; Cyl Crank Speed #2; Cyl Crank Speed #3; Cyl Crank Speed #4; Cyl Crank Speed #5; Cyl Crank Speed #6; Cylinder Cranking Speed Variation Test."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2686"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2686"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_2686", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2686", "description": "Captured to learn this reply's layout. Its listed contents: LAF Sensor Lean Side Deviation Learned; LAF Sensor Lean Side Deviation Learned (Bank1); LAF Sensor Learned; LAF sensor learning(Bank1); LAF sensor learning(Bank2)."}
   ]},
@@ -424,15 +424,15 @@
   "signals": [
     {"id": "ACCORD_RAW_10_2699", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 2699", "description": "Captured to learn this reply's layout. Its listed contents: EWG Freezing Information; EWG Learned Information; EWG Voltage From Lift Sensor; EWG Actual Lift; EWG Target Lift; EWG Battery Voltage; EWG Learned Value; EWG Output Duty; Turbocharger Bypass Control Valve Status; Intake Air High Temperature History; MAP Sensor; EWG Freezing Information Bank2; EWG Learned Information  Bank2; EWG Voltage From Lift Sensor Bank2; EWG Actual Lift Bank2; ...."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "269A"}, "freq": 30, "dbgfilter": { "to": 2017, "from": 2019 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "269A"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019], "from": 2021 },
   "signals": [
     {"id": "ACCORD_RAW_10_269A", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 269A", "description": "Captured to learn this reply's layout. Its listed contents: Torque Monitor(Acceletor Pedal Position); Torque Monitor(The Fast Torque Value); Torque Monitor(The Slow Torque Value); Tqrque Monitor(Accelerate Hazard Judging); Torque Monitor(Crank End Engine Torque); Torque Monitor(Accessories Friction); Torque Monitor(Engine Net Torque); TORQUE MONITOR(TAGET/ESTIMATED TORQUE); Torque Monitor(OBS Torque Monitor); Torque Monitor(Tm Ratio)."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "269B"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022, 2023], "from": 2025 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "269B"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "ACCORD_RAW_10_269B", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 269B", "description": "Captured to learn this reply's layout. Its listed contents: CMP A No Pulse Bank2; CMP A Noise Bank2."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "269C"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "269C"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_269C", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 269C", "description": "Captured to learn this reply's layout. Its listed contents: Fuel factor study value of No1 cylinder; Fuel factor study value of No2 cylinder; Fuel factor study value of No3 cylinder; Fuel factor study value of No4 cylinder; Fuel factor study value of No5 cylinder; Fuel factor study value of No6 cylinder."}
   ]},
@@ -500,23 +500,23 @@
   "signals": [
     {"id": "ACCORD_RAW_10_E40F", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 E40F", "description": "Captured to learn this reply's layout. Its listed contents: ECM Replace - Read."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E411"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E411"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_E411", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 E411", "description": "Captured to learn this reply's layout. Its listed contents: Ignition Cycle Counter(Engine Start)."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E412"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E412"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_E412", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 E412", "description": "Captured to learn this reply's layout. Its listed contents: RateBaseCapture  PGM-FI / PGM-FI_C_IPTData."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E413"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E413"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_E413", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 E413", "description": "Captured to learn this reply's layout. Its listed contents: RateBaseCapture  PGM-FI / PGM-FI_C_IPTData."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E414"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E414"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_E414", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 E414", "description": "Captured to learn this reply's layout. Its listed contents: RateBaseCapture  PGM-FI / PGM-FI_C_IPTData."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E415"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E415"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_E415", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 E415", "description": "Captured to learn this reply's layout. Its listed contents: HDS: CDRB86G(H); CDRB86G(L)."}
   ]},
@@ -548,11 +548,11 @@
   "signals": [
     {"id": "ACCORD_RAW_10_E50F", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 E50F", "description": "Captured to learn this reply's layout. Its listed contents: Startup at CanAtSubRec."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E5FF"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E5FF"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_E5FF", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 E5FF", "description": "Captured to learn this reply's layout. Its listed contents: DBW Stuck Status."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E600"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E600"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_E600", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 E600", "description": "Captured to learn this reply's layout. Its listed contents: Battery Voltage (related source wording; OEM record title unknown)."}
   ]},
@@ -568,7 +568,7 @@
   "signals": [
     {"id": "ACCORD_RAW_10_E800", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 E800", "description": "Captured to learn this reply's layout. Its listed contents: Stored parameter readback."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E801"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E801"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "ACCORD_RAW_10_E801", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 E801", "description": "Captured to learn this reply's layout. Its listed contents: FI_WRITE_PCS_DUTY parameter readback."}
   ]},
@@ -592,7 +592,7 @@
   "signals": [
     {"id": "ACCORD_RAW_10_E809", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 E809", "description": "Captured to learn this reply's layout. Its listed contents: ECM/PCM REPLACE; IQA DATA STATUS; OBTAIN DATA; WRITE DATA; WRITE IQA DATA."}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E80E"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022, 2023], "from": 2025 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "E80E"}, "freq": 60, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "ACCORD_RAW_10_E80E", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 10 22 E80E", "description": "Captured to learn this reply's layout. Its listed contents: Stored parameter readback."}
   ]},
