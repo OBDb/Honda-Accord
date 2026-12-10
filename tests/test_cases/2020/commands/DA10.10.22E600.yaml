@@ -1,17 +1,11 @@
 command_id: DA10.10.22E600
 test_cases:
 - expected_values:
-    ACCORD_RAW_10_E600: 56
-  response: 18DAF1100562E6003865
-- expected_values:
-    ACCORD_RAW_10_E600: 56
-  response: 18DAF1100562E60038B0
+    ACCORD_RAW_10_E600: 55
+  response: 18DAF1100562E60037E6
 - expected_values:
     ACCORD_RAW_10_E600: 56
   response: 18DAF1100562E60038FB
 - expected_values:
     ACCORD_RAW_10_E600: 57
   response: 18DAF1100562E6003914
-- expected_values:
-    ACCORD_RAW_10_E600: 57
-  response: 18DAF1100562E600392D
