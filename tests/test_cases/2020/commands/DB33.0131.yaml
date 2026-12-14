@@ -129,3 +129,8 @@ test_cases:
   response: |-
     18DAF11E044131FFFF
     18DAF1100441314D75
+- expected_values:
+    CLR_DIST: 20647
+  response: |-
+    18DAF11E044131FFFF
+    18DAF11004413150A7
