@@ -107,7 +107,7 @@ test_cases:
     18DAF11003410D46
     18DAF11E03410D46
 - expected_values:
-    VSS: 5
+    VSS: 0
   response: |-
-    18DAF11E03410D05
-    18DAF11003410D05
+    18DAF11E03410D00
+    18DAF11003410D00
