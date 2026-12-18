@@ -70,3 +70,23 @@ test_cases:
     18DAF1010341112D55555555
     18DAF1060341112D55555555
     18DAF1020341112D55555555
+- expected_values:
+    TP: 13.72549
+  response: |-
+    18DAF11003411123
+    18DAF11E03411123
+- expected_values:
+    TP: 14.5098
+  response: |-
+    18DAF11E03411125
+    18DAF11003411125
+- expected_values:
+    TP: 51.37255
+  response: |-
+    18DAF11E03411186
+    18DAF11003411183
+- expected_values:
+    TP: 55.68627
+  response: |-
+    18DAF11E0341118F
+    18DAF1100341118E
