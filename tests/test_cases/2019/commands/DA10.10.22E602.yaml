@@ -1,0 +1,14 @@
+command_id: DA10.10.22E602
+test_cases:
+- expected_values:
+    ACCORD_RAW_10_E602: 11
+  response: 18DAF1100662E6020B2800
+- expected_values:
+    ACCORD_RAW_10_E602: 12
+  response: 18DAF1100662E6020CCC00
+- expected_values:
+    ACCORD_RAW_10_E602: 15
+  response: 18DAF1100662E6020F0800
+- expected_values:
+    ACCORD_RAW_10_E602: 21
+  response: 18DAF1100662E602154C00
