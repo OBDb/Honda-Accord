@@ -2,9 +2,9 @@ command_id: DB33.0170
 test_cases:
 - expected_values:
     BP_A: BP_A_OL
-    BP_A_ACT: 101.09375
+    BP_A_ACT: 96.21875
     BP_A_ACT_SUP: 1
-    BP_A_CMD: 100.875
+    BP_A_CMD: 96.96875
     BP_A_CMD_SUP: 1
     BP_A_SUP: 1
     BP_B_ACT: 0
@@ -13,8 +13,8 @@ test_cases:
     BP_B_CMD_SUP: 0
     BP_B_SUP: 0
   response: |-
-    18DAF110100C4170070C9C0C
-    18DAF11021A3000000000155
+    18DAF110100C4170070C1F0C
+    18DAF1102107000000000155
 - expected_values:
     BP_A: BP_A_OL
     BP_A_ACT: 103.53125
@@ -45,21 +45,6 @@ test_cases:
   response: |-
     18DAF110100C4170070CB30C
     18DAF11021D0000000000155
-- expected_values:
-    BP_A: BP_A_OL
-    BP_A_ACT: 104.25
-    BP_A_ACT_SUP: 1
-    BP_A_CMD: 101.65625
-    BP_A_CMD_SUP: 1
-    BP_A_SUP: 1
-    BP_B_ACT: 0
-    BP_B_ACT_SUP: 0
-    BP_B_CMD: 0
-    BP_B_CMD_SUP: 0
-    BP_B_SUP: 0
-  response: |-
-    18DAF110100C4170070CB50D
-    18DAF1102108000000000155
 - expected_values:
     BP_A: BP_A_CL
     BP_A_ACT: 104.59375

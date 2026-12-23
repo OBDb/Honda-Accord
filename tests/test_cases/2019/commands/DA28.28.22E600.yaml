@@ -4,6 +4,9 @@ test_cases:
     ACCORD_RAW_28_E600: 48
   response: 18DAF1280562E6003007
 - expected_values:
+    ACCORD_RAW_28_E600: 48
+  response: 18DAF1280562E600301D
+- expected_values:
     ACCORD_RAW_28_E600: 56
   response: 18DAF1280562E60038BA
 - expected_values:
