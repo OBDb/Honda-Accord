@@ -105,6 +105,7 @@ supported_commands_by_ecu:
   - DB33.0106:SHRTFT1
   - DB33.010C:RPM
   - DB33.010D:VSS
+  - DB33.010F:IAT
   - DB33.0110:MAF
   - DB33.0111:TP
   - DB33.011C:OBDSUP
@@ -124,6 +125,7 @@ unsupported_commands_by_ecu:
   - 7E0.0106:SHRTFT1
   - 7E0.010C:RPM
   - 7E0.010D:VSS
+  - 7E0.010F:IAT
   - 7E0.0110:MAF
   - 7E0.0111:TP
   - 7E0.012F:FLI
