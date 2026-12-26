@@ -15,3 +15,8 @@ test_cases:
   response: |-
     18DAF11E03413363
     18DAF11003413363
+- expected_values:
+    BARO: 100
+  response: |-
+    18DAF11E03413364
+    18DAF11003413364

@@ -7,5 +7,5 @@ test_cases:
     SHRTFT1: 14.84375
   response: 18DAF10E03410693
 - expected_values:
-    SHRTFT1: -7.8125
-  response: 18DAF11003410676
+    SHRTFT1: -9.375
+  response: 18DAF11003410674
