@@ -1,47 +1,37 @@
 command_id: DB33.010C
 test_cases:
 - expected_values:
-    RPM: 808
+    RPM: 727
   response: |-
-    18DAF11004410C0C7C
-    18DAF11E04410C0CA0
+    18DAF11004410C0B60
+    18DAF11E04410C0B5C
 - expected_values:
-    RPM: 760
+    RPM: 1640
   response: |-
-    18DAF11004410C0CB4
-    18DAF11E04410C0BE0
+    18DAF11004410C19F8
+    18DAF11E04410C19A0
 - expected_values:
-    RPM: 1205
+    RPM: 2019
   response: |-
-    18DAF11004410C12BC
-    18DAF11E04410C12D4
+    18DAF11004410C1F84
+    18DAF11E04410C1F8C
 - expected_values:
-    RPM: 1242
+    RPM: 2067
   response: |-
-    18DAF11004410C1368
-    18DAF11E04410C1368
+    18DAF11004410C204C
+    18DAF11E04410C204C
 - expected_values:
-    RPM: 1275
+    RPM: 2631
   response: |-
-    18DAF11004410C13C4
-    18DAF11E04410C13EC
-- expected_values:
-    RPM: 1366
-  response: |-
-    18DAF11004410C1540
-    18DAF11E04410C1558
+    18DAF11004410C2920
+    18DAF11E04410C291C
 - expected_values:
     RPM: 785
   response: |-
     18DAF11E04410C0C64
     18DAF11004410C0C44
 - expected_values:
-    RPM: 1347
+    RPM: 1575
   response: |-
-    18DAF11E04410C12EC
-    18DAF11004410C150C
-- expected_values:
-    RPM: 1284
-  response: |-
-    18DAF11E04410C1664
-    18DAF11004410C1410
+    18DAF11E04410C1910
+    18DAF11004410C189C
