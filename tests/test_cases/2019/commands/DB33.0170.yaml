@@ -46,6 +46,21 @@ test_cases:
     18DAF110100C4170070C630C
     18DAF1102160000000000155
 - expected_values:
+    BP_A: BP_A_CL
+    BP_A_ACT: 103.1875
+    BP_A_ACT_SUP: 1
+    BP_A_CMD: 100.90625
+    BP_A_CMD_SUP: 1
+    BP_A_SUP: 1
+    BP_B_ACT: 0
+    BP_B_ACT_SUP: 0
+    BP_B_CMD: 0
+    BP_B_CMD_SUP: 0
+    BP_B_SUP: 0
+  response: |-
+    18DAF110100C4170070C9D0C
+    18DAF11021E6000000000255
+- expected_values:
     BP_A: BP_A_OL
     BP_A_ACT: 103.53125
     BP_A_ACT_SUP: 1
@@ -60,21 +75,6 @@ test_cases:
   response: |-
     18DAF110100C4170070CB10C
     18DAF11021F1000000000155
-- expected_values:
-    BP_A: BP_A_CL
-    BP_A_ACT: 102.5
-    BP_A_ACT_SUP: 1
-    BP_A_CMD: 102.875
-    BP_A_CMD_SUP: 1
-    BP_A_SUP: 1
-    BP_B_ACT: 0
-    BP_B_ACT_SUP: 0
-    BP_B_CMD: 0
-    BP_B_CMD_SUP: 0
-    BP_B_SUP: 0
-  response: |-
-    18DAF110100C4170070CDC0C
-    18DAF11021D0000000000255
 - expected_values:
     BP_A: BP_A_CL
     BP_A_ACT: 105.28125
