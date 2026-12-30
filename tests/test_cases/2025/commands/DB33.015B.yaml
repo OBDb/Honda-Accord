@@ -61,6 +61,13 @@ test_cases:
     18DAF11003415B9E
     18DAF1100641A60005546A
 - expected_values:
+    BAT_SOC: 63.92157
+  response: |-
+    18DAF10703415BA3
+    18DAF10103415BA3
+    18DAF11003415BA3
+    18DAF11003412F93
+- expected_values:
     BAT_SOC: 66.27451
   response: |-
     18DAF10703415BA9
